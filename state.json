@@ -2,7 +2,7 @@
   "open_trades": {
     "ENA": {
       "entry": 0.1272,
-      "exit_line": 0.1261,
+      "exit_line": 0.1273,
       "initial_stop": 0.12279770621108814,
       "opened": "2026-12-23T11:02-07:00",
       "qty": 1501.4899770316827
