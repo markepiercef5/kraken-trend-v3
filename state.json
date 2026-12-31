@@ -2,7 +2,7 @@
   "open_trades": {
     "NEAR": {
       "entry": 2.5392,
-      "exit_line": 2.4889,
+      "exit_line": 2.492,
       "initial_stop": 2.430718156827864,
       "opened": "2026-12-30T13:02-07:00",
       "qty": 60.93185556878341
